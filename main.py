@@ -23,3 +23,6 @@ def read_item(item_id: int, q: str | None = None):
 @app.post("/items/")
 def create_item(item: Item):
     return {"message": "Item created successfully", "item": item}
+
+
+#mykykykcykiy,vykjm
